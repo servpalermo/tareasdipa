@@ -1,0 +1,6 @@
+<Files "config.php">
+  Require all denied
+</Files>
+
+RedirectMatch 403 ^/app/lib/.*$
+RedirectMatch 403 ^/app/schema\.sql$
